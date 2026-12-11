@@ -1,13 +1,10 @@
 
 <h1 align="center">Hola, soy Adrian Perez <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"></h1>
 
-<!-- ## 👋 &nbsp;Hey there! I'm Pedro Medina -->
 
 ### 👨🏻‍💻 &nbsp; Sobre mi
 
-Soy un estudiante de ingenieria en telecomunicaciones con especialidad en sistemas📡. Me gusta programar a su debido tiempo y estoy interesado en saber más y
-más cada vez que pueda y se de la oportunidad🤓
-
+Soy un estudiante de ingenieria en telecomunicaciones con especialidad en sistemas📡. A su vez también me gusta mucho el mundo de la informática y las redes, aunque no le dedique tanto tiempo como a lo otro, pero es algo que me fascina aunque no lo parezca🤓. Me gusta mucho dejar nota de aquellos proyectos o trabajos interesantes que he hecho hasta ahora y a los que le he dedicado mucho tiempo(aunque en la mayoria el problema era yo y no el codigo😅)...si te interesa puedes cotillearlos, por mi no hay problema👌
 
 
 <h2 align="left" >My Skills Include</h2>
