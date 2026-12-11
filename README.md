@@ -15,8 +15,8 @@ Soy un estudiante de ingenieria en telecomunicaciones con especialidad en sistem
   ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)&nbsp;
   ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)&nbsp;
   ![PYTHON](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)&nbsp;
-  ![Java](https://img.shields.io/badge/-java-E34A86?style=flat-square&logo=java)&nbsp;
-  ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c)
+  ![Java](https://img.shields.io/badge/-java-E34A86?style=for-the-badge&logo=java)&nbsp;
+  ![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=c)
 
 ---
 
@@ -34,7 +34,7 @@ Soy un estudiante de ingenieria en telecomunicaciones con especialidad en sistem
 ### 🤝🏻 &nbsp; Conecta conmigo
 
 
- href="adrpergon1:adrpergon1@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836.svg?style=for-the-badge&logo=Gmail&logoColor=white"
+ href="mailto:adrpergon1@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836.svg?style=for-the-badge&logo=Gmail&logoColor=white"
  href="https://www.instagram.com/adriiaanpg/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"
  
 
