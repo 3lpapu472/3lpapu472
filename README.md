@@ -9,10 +9,6 @@ Soy un estudiante de ingenieria en telecomunicaciones con especialidad en sistem
 ---
 
 
-<h2 align="left" >Lenguajes de programacion:</h2>
-
-
-
 ### 🛠 &nbsp;Tech Stack
 <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
 
@@ -23,7 +19,7 @@ Soy un estudiante de ingenieria en telecomunicaciones con especialidad en sistem
   ![Java](https://img.shields.io/badge/-java-E34A86?style=flat-square&logo=java)&nbsp;
   ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c)
 
-
+---
 
   ### 🧰 &nbsp;Other Tools 
   
@@ -32,10 +28,7 @@ Soy un estudiante de ingenieria en telecomunicaciones con especialidad en sistem
   ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)&nbsp;
   ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)&nbsp;
 
-
-<p align="center">
-  <img src="https://github.com/MedinaPedroDev/MedinaPedroDev/raw/output/github-contribution-grid-snake-dark.svg" alt="snake"></center>
-</p>
+---
 
 ### 🤝🏻 &nbsp; Conecta conmigo
 
