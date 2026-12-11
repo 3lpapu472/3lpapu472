@@ -33,10 +33,9 @@ Soy un estudiante de ingenieria en telecomunicaciones con especialidad en sistem
 
 ### 🤝🏻 &nbsp; Conecta conmigo
 
-<p align="center">
-<a href="adrpergon1:adrpergon1@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836.svg?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
-<a href="https://www.instagram.com/adriiaanpg/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"/></a>
-</p>
+
+ href="adrpergon1:adrpergon1@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836.svg?style=for-the-badge&logo=Gmail&logoColor=white"
+ href="https://www.instagram.com/adriiaanpg/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"
 
 -----
 
