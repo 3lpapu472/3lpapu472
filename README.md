@@ -46,4 +46,4 @@ Soy un estudiante de ingenieria en telecomunicaciones con especialidad en sistem
 
 Credit: [3lpapu472](https://github.com/3lpapu472)
 
-Last Edited on: 21/11/2026
+Last Edited on: 11/12/2026
