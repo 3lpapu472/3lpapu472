@@ -6,8 +6,10 @@
 
 Soy un estudiante de ingenieria en telecomunicaciones con especialidad en sistemas📡. A su vez también me gusta mucho el mundo de la informática y las redes, aunque no le dedique tanto tiempo como a lo otro, pero es algo que me fascina aunque no lo parezca🤓. Me gusta mucho dejar nota de aquellos proyectos o trabajos interesantes que he hecho hasta ahora y a los que le he dedicado mucho tiempo(aunque en la mayoria el problema era yo y no el codigo😅)...si te interesa puedes cotillearlos, por mi no hay problema👌
 
+---
 
-<h2 align="left" >My Skills Include</h2>
+
+<h2 align="left" >Lenguajes de programacion:</h2>
 
 
 
