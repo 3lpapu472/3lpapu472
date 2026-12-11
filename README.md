@@ -18,7 +18,7 @@ Soy un estudiante de ingenieria en telecomunicaciones con especialidad en sistem
   ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)&nbsp;
   ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)&nbsp;
   ![PYTHON](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)&nbsp;
-  ![Java](https://img.shields.io/badge/-java-E34A86?style=flat-square&logo=java);
+  ![Java](https://img.shields.io/badge/-java-E34A86?style=flat-square&logo=java)&nbsp;
   ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c)
 
 
